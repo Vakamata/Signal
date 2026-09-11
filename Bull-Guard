@@ -1,0 +1,26 @@
+package com.bullguard.app 
+│Bull-Guard/
+├── .github/
+│   └── workflows/
+│       └── build-apk.yml
+│
+├── app/
+│   ├── build.gradle.kts
+│   │
+│   └── src/
+│       └── main/
+│           ├── AndroidManifest.xml
+│           │
+│           ├── java/
+│           │   └── com/
+│           │       └── bullguard/
+│           │           └── app/
+│           │               └── MainActivity.kt
+│           │
+│           └── res/
+│               └── values/
+│                   └── styles.xml
+│
+├── build.gradle.kts
+├── settings.gradle.kts
+└── gradle.properties
